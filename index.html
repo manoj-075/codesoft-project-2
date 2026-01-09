@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sales Prediction App</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="calc-page">
+
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+    <div class="card prediction-card shadow-lg p-4">
+
+        <h2 class="text-center mb-1">📊 Sales Prediction</h2>
+        <p class="text-center text-muted mb-4">
+            Predict future sales using advertising data
+        </p>
+
+        <form method="post">
+            <div class="mb-3">
+                <label class="form-label">TV Advertisement Budget</label>
+                <input type="number" step="any" name="tv" class="form-control" placeholder="Eg: 200" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Radio Advertisement Budget</label>
+                <input type="number" step="any" name="radio" class="form-control" placeholder="Eg: 40" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Newspaper Advertisement Budget</label>
+                <input type="number" step="any" name="newspaper" class="form-control" placeholder="Eg: 30" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Predict Sales</button>
+        </form>
+
+        {% if prediction %}
+        <div class="alert alert-success text-center mt-4">
+            <h6 class="mb-1">💰 Predicted Sales</h6>
+            <h3>{{ prediction }}</h3>
+        </div>
+        {% endif %}
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* GLOBAL */
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* CONTAINER GLASS */
+.container {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* CARD GLASS */
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* BUTTON */
+.btn {
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+/* HEADINGS */
+h2, h3, h4, h5 {
+    font-weight: 600;
+}
+
+/* INPUT */
+input {
+    border-radius: 12px !important;
+}
+
+/* CHART BACKGROUND FIX */
+canvas {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+/* LINK */
+a {
+    text-decoration: none;
+}
+
+/* NAVBAR FIX */
+.navbar {
+    background: rgba(255,255,255,0.15) !important;
+    backdrop-filter: blur(10px);
+}

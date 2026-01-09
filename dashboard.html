@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Prediction Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <!-- PROJECT USE -->
+    <div class="mb-5">
+        <h2>📊 Sales Prediction Dashboard</h2>
+        <p>
+            This project helps businesses understand how advertising investments
+            impact sales and profit. By using simple inputs, users can predict
+            sales performance and make smarter decisions.
+        </p>
+    </div>
+
+    <!-- NEWS -->
+    <div class="mb-5">
+        <h4>📰 Daily Business News</h4>
+       <ul>
+    {% for news in news_list %}
+        <li>
+            <a href="{{ news.url }}" target="_blank">{{ news.title }}</a>
+        </li>
+    {% endfor %}
+</ul>
+
+    </div>
+
+    <!-- CALCULATOR BUTTON -->
+    <div class="mb-5">
+        <a href="/calculator" class="btn btn-primary btn-lg">
+            Open Sales Calculator
+        </a>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="mb-5">
+        <h4>ℹ️ About Us</h4>
+        <p>
+            Email: manojkumar@gmail.com <br>
+            Phone: 9876543210 <br>
+            Location: Chennai, India
+        </p>
+        <p>
+            We build simple AI-powered tools to help businesses
+            understand sales, investment, and profit easily.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
